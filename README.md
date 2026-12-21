@@ -1,5 +1,5 @@
 # Excel_Sales_Dashboard
-![Sales_Dashboard](https://docs.google.com/spreadsheets/d/1-4F7iKeQbbbKujnQCrwgsBxLBqPFWXYr/edit?gid=1197829627#gid=1197829627)
+<a href="https://docs.google.com/spreadsheets/d/1-4F7iKeQbbbKujnQCrwgsBxLBqPFWXYr/edit?gid=1197829627#gid=1197829627"> Sales_Dashboard </a>
 
 ## Introduction
 This sales dashboard was created to help the owner of the store investigate its sales performance through data cleaning, analysis, and visualization and ensure raw data are turned into meaningful business insights.
@@ -17,7 +17,8 @@ The following Excel skills were utilized for this analysis:
 ### Data Jobs Dataset
 The dataset used for this project is a simulated data, which provides a foundation in analyzing data. The data contains detailed information on products, regions, categories, and other essential data that are shown here.
 
-The dataset is available on: ![Dataset](https://docs.google.com/spreadsheets/d/1-4F7iKeQbbbKujnQCrwgsBxLBqPFWXYr/edit?gid=791054663#gid=791054663). It includes detailed information on:
+The dataset is available on: <a href="https://docs.google.com/spreadsheets/d/1-4F7iKeQbbbKujnQCrwgsBxLBqPFWXYr/edit?gid=791054663#gid=791054663"> Dataset </a>
+It includes detailed information on:
 
 - 👨‍💼 Customer Representative
 - 💰 Cost Price
@@ -28,14 +29,14 @@ The dataset is available on: ![Dataset](https://docs.google.com/spreadsheets/d/1
 
 ### 📊 Pivot Tables
 #### Product_By_Profit
-![Product_By_Profit](https://drive.google.com/drive/folders/1GgV-9h2jCemhaEfpx02mhXNlWcXr5zeC)
+ <a href="https://drive.google.com/drive/folders/1GgV-9h2jCemhaEfpx02mhXNlWcXr5zeC"> Product_By_Profit </a>
 
 🔢 I created a PivotTable using the clean dataset I imported into power pivot.
 📊 I moved the product to the rows area and profit into the values area.
 
 ### 📈 Pivot Charts
 #### 📊 Monthly Customers - Line Chart
-![Monthly_Customers](https://drive.google.com/drive/folders/1GgV-9h2jCemhaEfpx02mhXNlWcXr5zeC)
+<a href="https://drive.google.com/drive/folders/1GgV-9h2jCemhaEfpx02mhXNlWcXr5zeC"> Monthly_Customers </a>
 
 - #### 🛠️ Excel Features: Utilized line chart feature (with formatted salary values) and optimized layout for clarity.
 - #### 🎨 Design Choice: Line chart to illustrate time-series analysis.
