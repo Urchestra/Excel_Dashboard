@@ -1,5 +1,5 @@
 # Excel_Sales_Dashboard
-<a href="https://docs.google.com/spreadsheets/d/1-4F7iKeQbbbKujnQCrwgsBxLBqPFWXYr/edit?gid=1197829627#gid=1197829627"> Sales_Dashboard </a>
+<a href="https://docs.google.com/spreadsheets/d/1-4F7iKeQbbbKujnQCrwgsBxLBqPFWXYr/edit?gid=2002306792#gid=2002306792"> Sales_Dashboard </a>
 
 ## Introduction
 This sales dashboard was created to help the owner of the store investigate its sales performance through data cleaning, analysis, and visualization and ensure raw data are turned into meaningful business insights.
@@ -29,14 +29,14 @@ The dataset is available on: <a href="https://docs.google.com/spreadsheets/d/1-4
 
 ### 📊 Pivot Tables
 #### Product_By_Profit
- <a href="https://drive.google.com/drive/folders/1GgV-9h2jCemhaEfpx02mhXNlWcXr5zeC"> Product_By_Profit </a>
+ <a href="https://drive.google.com/file/d/1jrpzeSnWKjffKIfdlkaGvehelj_IQ86p/view?usp=sharing"> Product_By_Profit </a>
 
 🔢 I created a PivotTable using the clean dataset I imported into power pivot.
 📊 I moved the product to the rows area and profit into the values area.
 
 ### 📈 Pivot Charts
 #### 📊 Monthly Customers - Line Chart
-<a href="https://drive.google.com/drive/folders/1GgV-9h2jCemhaEfpx02mhXNlWcXr5zeC"> Monthly_Customers </a>
+<a href="https://drive.google.com/file/d/16GjeyG8ijjAizUkFKduE-XnPKnX9rQkO/view?usp=sharing"> Monthly_Customers </a>
 
 - #### 🛠️ Excel Features: Utilized line chart feature (with formatted salary values) and optimized layout for clarity.
 - #### 🎨 Design Choice: Line chart to illustrate time-series analysis.
