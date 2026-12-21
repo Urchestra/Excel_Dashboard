@@ -2,7 +2,8 @@
 <a href="https://docs.google.com/spreadsheets/d/1-4F7iKeQbbbKujnQCrwgsBxLBqPFWXYr/edit?gid=2002306792#gid=2002306792"> Sales_Dashboard </a>
 
 ## Introduction
-This sales dashboard was created to help the owner of the store investigate its sales performance through data cleaning, analysis, and visualization and ensure raw data are turned into meaningful business insights.
+This sales dashboard was created to help the owner of the store investigate its sales performance through data cleaning, analysis, and visualization.
+It ensured raw data are turned into meaningful business insights.
 
 ### Dashboard File
 My final dashboard is in .
