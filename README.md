@@ -37,10 +37,10 @@ The dataset is available on: ![Dataset](https://docs.google.com/spreadsheets/d/1
 #### 📊 Monthly Customers - Line Chart
 ![Monthly_Customers](https://drive.google.com/drive/folders/1GgV-9h2jCemhaEfpx02mhXNlWcXr5zeC)
 
-#### 🛠️ Excel Features: Utilized line chart feature (with formatted salary values) and optimized layout for clarity.
-#### 🎨 Design Choice: Line chart to illustrate time-series analysis.
-#### 📉 Data Organization: Sorted month by descending customer for improved readability.
-#### 💡 Insights Gained: This enables quick identification of monthly trends, signifying a sharp drop in May monthly sales.
+- #### 🛠️ Excel Features: Utilized line chart feature (with formatted salary values) and optimized layout for clarity.
+- #### 🎨 Design Choice: Line chart to illustrate time-series analysis.
+- #### 📉 Data Organization: Sorted month by descending customer for improved readability.
+- #### 💡 Insights Gained: This enables quick identification of monthly trends, signifying a sharp drop in May monthly sales.
 
 ### 🧮 DAX (Data Analysis Expressions)
 #### Revenue := REVENUE(
