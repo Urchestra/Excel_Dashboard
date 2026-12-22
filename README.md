@@ -7,7 +7,7 @@ It ensured raw data are turned into meaningful business insights.
 
 ### Dashboard File
 My final dashboard file is in:
-<a href="https://drive.google.com/drive/folders/1GgV-9h2jCemhaEfpx02mhXNlWcXr5zeC?usp=sharing"> Sales_Dashboard </a>
+<a href="https://drive.google.com/drive/folders/1GgV-9h2jCemhaEfpx02mhXNlWcXr5zeC?usp=sharing"> Dashboard_File </a>
 
 ### Excel Skills Used
 The following Excel skills were utilized for this analysis:
