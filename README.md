@@ -47,17 +47,17 @@ It includes detailed information on:
 - #### 💡 Insights Gained: This enables quick identification of monthly trends, signifying a sharp drop in May monthly sales.
 
 ### 🧮 DAX (Data Analysis Expressions)
-#### Revenue := REVENUE(
-(quantity) * (unit_price)
-)
+> #### Revenue := REVENUE(
+> (quantity) * (unit_price)
+> )
 
-#### Cost of Goods := COST_OF_GOODS(
-(quantity) * (cost_price)
-)
+> #### Cost of Goods := COST_OF_GOODS(
+> (quantity) * (cost_price)
+> )
 
-#### Profit := PROFIT(
-(revenue) - (cost_of_goods)
-)
+> #### Profit := PROFIT(
+> (revenue) - (cost_of_goods)
+> )
 
 ## Conclusion
 I created this dashboard to showcase insights into sales performance across various category and region. This dashboard allows the store owner to make informed decisions about the growth of their store. I explored different variables to understand the sales performance. Most especially, I noticed that the month of May recorded a significant drop in customers, Peter generated most sales, Lagos showcased a high cost of production, and Laptop A13 returned mouthwatering profit.
