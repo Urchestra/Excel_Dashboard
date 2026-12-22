@@ -1,5 +1,5 @@
 # Excel_Sales_Dashboard
-<a href="https://docs.google.com/spreadsheets/d/1iXxGwitCaIB2UhF8jBFrMU3-fw6MI2PB/edit?gid=279725824#gid=279725824"> Sales_Dashboard </a>
+<a href="https://docs.google.com/spreadsheets/d/1gXWIiPavg5Zfho0y-ICEvegfQ507Vifs/edit?gid=923680856#gid=923680856"> Sales_Dashboard </a>
 
 ## Introduction
 This sales dashboard was created to help the owner of the store investigate its sales performance through data cleaning, analysis, and visualization.
@@ -7,7 +7,7 @@ It ensured raw data are turned into meaningful business insights.
 
 ### Dashboard File
 My final dashboard is in:
-<a href="https://docs.google.com/spreadsheets/d/1iXxGwitCaIB2UhF8jBFrMU3-fw6MI2PB/edit?gid=279725824#gid=279725824"> Sales_Dashboard </a>
+<a href="https://docs.google.com/spreadsheets/d/1gXWIiPavg5Zfho0y-ICEvegfQ507Vifs/edit?usp=sharing&ouid=108191059156976576485&rtpof=true&sd=true"> Sales_Dashboard </a>
 
 ### Excel Skills Used
 The following Excel skills were utilized for this analysis:
@@ -19,7 +19,7 @@ The following Excel skills were utilized for this analysis:
 ### Data Jobs Dataset
 The dataset used for this project is a simulated data, which provides a foundation in analyzing data. The data contains detailed information on products, regions, categories, and other essential data that are shown here.
 
-The dataset is available on: <a href="https://docs.google.com/spreadsheets/d/1-4F7iKeQbbbKujnQCrwgsBxLBqPFWXYr/edit?gid=791054663#gid=791054663"> Dataset </a>
+The dataset is available on: <a href="https://docs.google.com/spreadsheets/d/1gXWIiPavg5Zfho0y-ICEvegfQ507Vifs/edit?gid=1536342438#gid=1536342438"> Dataset </a>
 
 It includes detailed information on:
 
