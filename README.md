@@ -6,8 +6,8 @@ This sales dashboard was created to help the owner of the store investigate its 
 It ensured raw data are turned into meaningful business insights.
 
 ### Dashboard File
-My final dashboard is in:
-<a href="https://docs.google.com/spreadsheets/d/1gXWIiPavg5Zfho0y-ICEvegfQ507Vifs/edit?usp=sharing&ouid=108191059156976576485&rtpof=true&sd=true"> Sales_Dashboard </a>
+My final dashboard file is in:
+<a href="https://drive.google.com/drive/folders/1GgV-9h2jCemhaEfpx02mhXNlWcXr5zeC?usp=sharing"> Sales_Dashboard </a>
 
 ### Excel Skills Used
 The following Excel skills were utilized for this analysis:
