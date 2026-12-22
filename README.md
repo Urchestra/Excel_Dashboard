@@ -1,12 +1,13 @@
 # Excel_Sales_Dashboard
-<a href="https://docs.google.com/spreadsheets/d/1-4F7iKeQbbbKujnQCrwgsBxLBqPFWXYr/edit?gid=2002306792#gid=2002306792"> Sales_Dashboard </a>
+<a href="https://docs.google.com/spreadsheets/d/1iXxGwitCaIB2UhF8jBFrMU3-fw6MI2PB/edit?gid=279725824#gid=279725824"> Sales_Dashboard </a>
 
 ## Introduction
 This sales dashboard was created to help the owner of the store investigate its sales performance through data cleaning, analysis, and visualization.
 It ensured raw data are turned into meaningful business insights.
 
 ### Dashboard File
-My final dashboard is in .
+My final dashboard is in:
+<a href="https://docs.google.com/spreadsheets/d/1iXxGwitCaIB2UhF8jBFrMU3-fw6MI2PB/edit?gid=279725824#gid=279725824"> Sales_Dashboard </a>
 
 ### Excel Skills Used
 The following Excel skills were utilized for this analysis:
