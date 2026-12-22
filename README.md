@@ -20,7 +20,8 @@ The following Excel skills were utilized for this analysis:
 The dataset used for this project is a simulated data, which provides a foundation in analyzing data. The data contains detailed information on products, regions, categories, and other essential data that are shown here.
 
 The dataset is available on: <a href="https://docs.google.com/spreadsheets/d/1-4F7iKeQbbbKujnQCrwgsBxLBqPFWXYr/edit?gid=791054663#gid=791054663"> Dataset </a>
- It includes detailed information on:
+
+It includes detailed information on:
 
 - 👨‍💼 Customer Representative
 - 💰 Cost Price
